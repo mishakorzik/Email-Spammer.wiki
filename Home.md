@@ -15,10 +15,8 @@
 #### Enter a command to start Email-Spamer.
 
 * `cd Email-Spammer`
-* `python random_spam.py`
+* `python custom_spam.py`
 
-**random_spam.py: it will select a random email address for spam**
-* `python random_spam.py`
 
 **custom_spam.py: there you will need to select an email address for spam**
 * `python custom_spam.py`
