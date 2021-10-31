@@ -8,6 +8,7 @@
 - [x] Quickly and clearly
 - [x] More supported services
 - [x] Functionality
+- [x] Free mailing
 
 -----
 
